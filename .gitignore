@@ -1,0 +1,28 @@
+# Node dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Python dependencies and environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Build directories
+frontend/dist/
+frontend/build/
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Database files
+backend/chroma_db/*.sqlite3
+backend/chroma_db/*.db
